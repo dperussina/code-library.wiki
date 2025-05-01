@@ -6,16 +6,15 @@ This Wiki provides navigation and information about the **Code Library** reposit
 
 Explore the library's contents through the following pages:
 
-*   **[[Language Examples]]**
+*   **Language Examples**
     *   [[Python]]
     *   [[Shell Scripting]]
     *   [[SQL]]
     *   [[Rust]]
-*   **[[Setup & Usage]]**
+*   **Setup & Usage**
     *   [[Prerequisites and Environment]]
     *   [[LLM Tooling Integration]]
     *   [[Using as an MCP Server]]
-*   **[[Contributing]]**
 
 ---
 
